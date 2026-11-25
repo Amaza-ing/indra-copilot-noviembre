@@ -46,3 +46,6 @@ if (clockTime && clockHourHand && clockMinuteHand && clockSecondHand) {
   updateClock();
   window.setInterval(updateClock, 1000);
 }
+
+
+
