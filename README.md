@@ -10,6 +10,7 @@ El proyecto esta construido con HTML, CSS y JavaScript puros, sin frameworks ni 
 - [Tecnologias](#tecnologias)
 - [Estructura del proyecto](#estructura-del-proyecto)
 - [Como ejecutar el proyecto](#como-ejecutar-el-proyecto)
+- [Pruebas](#pruebas)
 - [Personalizacion](#personalizacion)
 - [Compatibilidad](#compatibilidad)
 
@@ -40,6 +41,8 @@ No se utilizan dependencias externas ni servicios externos.
 |-- index.html               # Documento principal y secciones de la pagina
 |-- styles.css               # Estilos, temas y diseno responsive
 |-- script.js                # Interacciones y reloj
+|-- tests/
+|   `-- script.test.js       # Pruebas de las interacciones
 |-- README.md                # Documentacion del proyecto
 `-- .github/
     `-- copilot-instructions.md
@@ -54,6 +57,14 @@ Abre `index.html` en un navegador moderno.
 ### Usar un servidor local
 
 Desde la raiz del proyecto, puedes usar la extension **Live Server** de VS Code y ejecutar `Open with Live Server`, o iniciar cualquier servidor estatico.
+
+## Pruebas
+
+Las pruebas usan el test runner integrado de Node.js y no requieren instalar dependencias. Desde la raiz del proyecto, ejecuta:
+
+```sh
+node --test
+```
 
 ## Personalizacion
 
